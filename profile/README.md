@@ -16,7 +16,11 @@
 | [Astrolabe Tools](https://github.com/Astrolabe-Melvor/tools) | Runs on your PC and reads your own save: best money and XP for your levels, gear you're missing, what to upgrade next. |
 | [Astrolabe Loader](https://github.com/Astrolabe-Melvor/loader) | Loads C# mods into the game, with windows drawn in the game's own style and rebindable keys. |
 
-Built for game version 0.11.6-alpha.1. The game is in alpha, so updates can change numbers before the wiki catches up.
+Built for game version 0.11.8. The game is in alpha, so updates can change numbers before the wiki catches up.
+
+## Support
+
+Astrolabe is free. If it saves you time and you want to chip in, you can tip on [Ko-fi](https://ko-fi.com/elo).
 
 ## Not official
 
